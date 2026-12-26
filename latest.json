@@ -1,13 +1,10 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "notes": [
-    "Recipes from videos: Dishlink watches and listens when the caption has no recipe. This needs a Claude key",
-    "Meal plan for the week, with one tap to add what you need to your groceries",
-    "Groceries sorted by aisle, with amounts added up",
-    "Cooking view with one step at a time",
-    "Metric or US units"
+    "The meal plan starts with today and shows the days ahead",
+    "Choose how far ahead it goes: tap the dates at the top"
   ],
-  "size": 22768815,
-  "sha256": "643f529f16d4ea49053239a29de8d343f8f54628a7b0cfd2c4f6d9310db047f5",
-  "url": "https://raw.githubusercontent.com/benortmann1-coder/dishlink-updates/main/dishlink-1.1.0.apk"
+  "size": 22770363,
+  "sha256": "a8b622659cf3445b80a13ba865b1159a6a25c0cd7a0b61f431c8ba09789bb1f6",
+  "url": "https://raw.githubusercontent.com/benortmann1-coder/dishlink-updates/main/dishlink-1.1.1.apk"
 }
