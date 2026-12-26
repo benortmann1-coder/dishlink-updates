@@ -1,12 +1,13 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "notes": [
-    "Double, triple or quadruple any recipe, also when it does not say how many it serves",
-    "Type any number of servings or any multiple, with no limit",
-    "Update Dishlink from inside the app, in Settings under App updates",
-    "The Cookbooks tab lists only your cookbooks"
+    "Recipes from videos: Dishlink watches and listens when the caption has no recipe. This needs a Claude key",
+    "Meal plan for the week, with one tap to add what you need to your groceries",
+    "Groceries sorted by aisle, with amounts added up",
+    "Cooking view with one step at a time",
+    "Metric or US units"
   ],
-  "size": 20364331,
-  "sha256": "f0b1cc7ba87f3ecc1a3478b880b9aefcdd364a0debd97f8a01fb0062d757e49f",
-  "url": "https://raw.githubusercontent.com/benortmann1-coder/dishlink-updates/main/dishlink-1.0.2.apk"
+  "size": 22768815,
+  "sha256": "643f529f16d4ea49053239a29de8d343f8f54628a7b0cfd2c4f6d9310db047f5",
+  "url": "https://raw.githubusercontent.com/benortmann1-coder/dishlink-updates/main/dishlink-1.1.0.apk"
 }
